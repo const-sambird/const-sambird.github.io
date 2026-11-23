@@ -8,6 +8,8 @@ I am currently working under my PhD advisor, [Dr Le Gruenwald](https://cs.ou.edu
 
 # curriculum vitae
 
+> [**View my CV**](/files/webcv_202611.pdf) (updated Nov 2026)
+
 **Doctor of Philosophy in Computer Science**, 2025--present
 
 - University of Oklahoma, *Norman, Oklahoma, United States*  
