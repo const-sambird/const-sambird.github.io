@@ -8,7 +8,7 @@ I am currently working under my PhD advisor, [Dr Le Gruenwald](https://cs.ou.edu
 
 # curriculum vitae
 
-> [**View my CV**](/files/webcv_202611.pdf) (updated Nov 2026)
+> [**View my full CV**](/cv) (pdf, updated Dec 2026)
 
 **Doctor of Philosophy in Computer Science**, 2025--present
 
@@ -30,8 +30,12 @@ I am currently working under my PhD advisor, [Dr Le Gruenwald](https://cs.ou.edu
 
 # publications
 
-- **Sam Bird**, Le Gruenwald, and Sven Groppe, "[QUBO-Driven Divergent Design Index Tuning for Distributed Databases](/papers/adda.pdf)", **to appear in** 2026 IEEE International Conference on Big Data (BigData), Phoenix, USA, 14-17 December 2026.
+- **Sam Bird**, Le Gruenwald, and Sven Groppe, "[QUBO-Driven Divergent Design Index Tuning for Distributed Databases](/papers/adda.pdf)", **to appear in** 2026 IEEE International Conference on Big Data (BigData), Phoenix, USA, 14-17 December 2026. ([slides](/files/adda_pres.pdf))
 - **Sam Bird**, Le Gruenwald, and Sven Groppe, "[A Divergent Index Tuning Advisor Using Quantum Machine Learning for Distributed Databases](/papers/qdina-final.pdf)", 2026 IEEE 42nd International Conference on Data Engineering Workshops (ICDEW), Montreal, Canada, 4-8 May 2026, 1-7. ([bibtex](/cite/qdina.bib))
+
+# service
+
+- **2026 IEEE International Conference on Big Data**, Session Chair: Geospatial, Environmental and Time Series Analytics, Phoenix, USA, 14-17 December 2026.
 
 # projects
 
